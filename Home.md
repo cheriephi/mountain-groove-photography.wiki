@@ -1,0 +1,1 @@
+This is a learning project for building a hybrid mobile app using web standards (HTML, CSS, JavaScript), PhoneGap and JQuery Mobile. It retrieves data from the http://www.MountainGroovePhotography.com web site for display.
